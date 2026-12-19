@@ -8,10 +8,10 @@ Landing pública de **Quizzit**: matemáticas y programación universitarias exp
 
 ## Qué hay aquí
 
-- `index.html` — landing estática, sin build ni dependencias.
-- `styles/` — estilos por bloques: base, hero y producto, secciones, cierre y responsive.
-- `script.js` — menú móvil, pestañas accesibles y demo interactiva de la regla de la potencia.
-- `assets/` — isotipo de Quizzit y portada para compartir.
+- `index.html`: landing estática, sin build ni dependencias.
+- `styles/`: estilos por bloques: base, hero y producto, secciones, cierre y responsive.
+- `script.js`: menú móvil, pestañas accesibles y demo interactiva de la regla de la potencia.
+- `assets/`: isotipo de Quizzit y portada para compartir.
 
 ## Ver en local
 

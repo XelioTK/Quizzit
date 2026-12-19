@@ -1,4 +1,4 @@
-/* Quizzit landing — mobile navigation, step tabs and live derivative demo */
+/* Quizzit landing: mobile navigation, step tabs and live derivative demo */
 (() => {
   const menuToggle = document.querySelector(".nav-toggle");
   const nav = document.getElementById("nav-menu");
