@@ -14,6 +14,7 @@
     </linearGradient>
   </defs>
   <g transform="translate(-242 -207) scale(2.05)">
+    <circle cx="248" cy="246" r="54" fill="#0A0518"/>
     <circle cx="248" cy="246" r="72" fill="none" stroke="url(#qg)" stroke-width="36"/>
     <line x1="304" y1="296" x2="332" y2="322" stroke="url(#qg)" stroke-width="46" stroke-linecap="round"/>
     <polyline points="231,241 243,254 270,228" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
