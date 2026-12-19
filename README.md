@@ -4,6 +4,8 @@ Landing pública de **Quizzit**: matemáticas y programación universitarias exp
 
 > **Beta pública:** el acceso es con cuenta de Google. En el lanzamiento se reinicia la base de datos y el progreso de prueba no se conserva.
 
+**Landing publicada:** https://xeliotk.github.io/Quizzit/
+
 ## Qué hay aquí
 
 - `index.html` — landing estática, sin build ni dependencias.
