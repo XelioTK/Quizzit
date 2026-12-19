@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="es" data-type="software" data-radius="soft" data-buttons="pill" data-motion="on">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quizzit — Entiende tus materias. Practica hasta dominarlas.</title>
+  <meta name="description" content="Tutoriales universitarios de matemáticas y programación: explicaciones paso a paso, práctica con pistas, evaluaciones por tema y tutor IA. Beta pública gratis con Google.">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <meta name="theme-color" content="#0A0518">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="assets/quizzit-logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:ital,opsz,wght@1,9..144,600&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/hero.css">
+  <link rel="stylesheet" href="styles/sections.css">
+  <link rel="stylesheet" href="styles/closing.css">
+  <link rel="stylesheet" href="styles/responsive.css">
+  <meta property="og:title" content="Quizzit — Matemáticas y programación, paso a paso">
+  <meta property="og:description" content="Explicaciones paso a paso, ejercicios que te corrigen y evaluaciones por tema. Beta pública gratis con Google.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://quizzit.app">
+  <meta property="og:image" content="https://quizzit.app/quizzit-portada.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Quizzit",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Web",
+      "url": "https://quizzit.app",
+      "description": "Tutoriales universitarios de matemáticas y programación con explicaciones paso a paso, práctica con pistas, evaluaciones por tema y tutor IA.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "MXN" }
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" id="top">
+    <div class="wrap nav-wrap">
+      <a class="brand" href="#top" aria-label="Quizzit — inicio">
+        <img src="assets/quizzit-logo.svg" alt="" width="36" height="36">
+        <span class="brand-name">Quizzit</span>
+        <span class="brand-stage">beta</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menú">
+        <span class="nav-toggle-lines" aria-hidden="true"><span></span><span></span></span>
+        <span class="nav-toggle-text">Menú</span>
+      </button>
+
+      <nav class="site-nav" id="nav-menu" aria-label="Principal">
+        <a href="#dentro">Funciones</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#materias">Materias</a>
+        <a href="#beta">Beta</a>
+        <a href="#preguntas">Preguntas</a>
+        <a class="nav-cta" href="https://quizzit.app/login">Entrar a la beta <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow" data-enter style="--i:0">
+            <span class="live-dot" aria-hidden="true"></span>
+            Beta pública abierta <span class="sep">·</span> Matemáticas + Programación
+          </p>
+
+          <h1 id="hero-title" data-enter style="--i:1">
+            Entiende tus materias.<br>
+            <em>Practica hasta dominarlas.</em>
+          </h1>
+
+          <p class="hero-lead" data-enter style="--i:2">
+            Explicaciones paso a paso, ejercicios que te corrigen y evaluaciones por tema para matemáticas y programación universitarias. Sin saltar entre apuntes sueltos.
+          </p>
+
+          <div class="hero-actions" data-enter style="--i:3">
+            <a class="btn btn-primary" href="https://quizzit.app/login">Entrar a la beta <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-quiet" href="#como-funciona">Ver cómo funciona <span aria-hidden="true">↓</span></a>
+          </div>
+
+          <p class="hero-note" data-enter style="--i:4">
+            <span class="note-mark" aria-hidden="true"></span>
+            <span>Gratis durante la beta</span> <span class="sep">·</span> <span>Entra con Google</span> <span class="sep">·</span> <span>La base de datos se reinicia en el lanzamiento</span>
+          </p>
+        </div>
+
+        <div class="hero-demo" data-enter style="--i:2">
+          <div class="app-window" aria-label="Vista previa interactiva de Quizzit">
+            <div class="app-chrome">
+              <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <div class="url-bar"><span class="url-lock" aria-hidden="true"></span><span class="url-text">quizzit.app/temas/calculo-diferencial/reglas-de-derivacion</span></div>
+              <span class="chip chip-live">beta</span>
+            </div>
+
+            <div class="app-body">
+              <aside class="app-side" aria-label="Tema de ejemplo">
+                <div class="app-side-head">
+                  <img src="assets/quizzit-logo.svg" alt="" width="24" height="24">
+                  <span>Cálculo Diferencial</span>
+                </div>
+                <p class="app-side-title">Reglas de Derivación</p>
+                <ol class="lesson-steps">
+                  <li><span class="step-dot done" aria-hidden="true">✓</span> Lee la explicación</li>
+                  <li class="active"><span class="step-dot" aria-hidden="true">2</span> Practica</li>
+                  <li><span class="step-dot" aria-hidden="true">3</span> Comprueba lo que sabes</li>
+                </ol>
+                <div class="side-note">
+                  <span class="mono-label">Ahora</span>
+                  <strong>Regla de la potencia</strong>
+                  <div class="formula-mini" aria-label="f de x igual a 3 x al cuadrado más 2 x menos 5">
+                    f(x) = 3x<sup>2</sup> + 2x − 5
+                  </div>
+                </div>
+              </aside>
+
+              <div class="app-main">
+                <div class="app-topline">
+                  <span class="chip">Regla de la potencia</span>
+                  <span class="app-progress">Práctica <strong>1 de 4</strong></span>
+                </div>
+
+                <p class="app-question">Deriva <span class="math">f(x) = 3x<sup>2</sup> + 2x − 5</span></p>
+                <p class="app-help" id="derivada-ayuda">Usa enteros y x. Puedes escribir <code>2x</code> o <code>6*x</code>.</p>
+
+                <form class="demo-form" id="demo-form" novalidate>
+                  <label class="field-label" for="derivada-input">Tu derivada</label>
+                  <div class="demo-row">
+                    <input class="demo-input" id="derivada-input" name="derivada" type="text" inputmode="text" autocomplete="off" spellcheck="false" placeholder="Por ejemplo: 2x+1" aria-describedby="derivada-ayuda derivada-feedback">
+                    <button class="btn btn-primary btn-small" type="submit">Comprobar</button>
+                  </div>
+                  <div class="demo-feedback" id="derivada-feedback" aria-live="polite"></div>
+                </form>
+
+                <div class="pizarra" aria-label="Pizarra de la regla de la potencia">
+                  <div class="pizarra-head">
+                    <span class="mono-label">Pizarra</span>
+                    <span class="mono-label" id="pizarra-step">Paso 1 de 3</span>
+                  </div>
+                  <div class="pizarra-line" id="pizarra-line">
+                    <span class="math">3x<sup>2</sup></span>
+                    <span class="arrow" aria-hidden="true">→</span>
+                    <span class="math accent" id="pizarra-term">6x</span>
+                  </div>
+                  <p class="pizarra-caption" id="pizarra-caption">Multiplica por el exponente y réstale uno al exponente.</p>
+                </div>
+
+                <div class="app-footer-row">
+                  <span class="mini-note">Tu progreso se guarda en tu cuenta.</span>
+                  <button type="button" class="text-btn" id="demo-hint">Ver pista</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="demo-float" aria-hidden="true">
+            <span class="float-number">80%</span>
+            <span class="float-label">de aciertos<br>para dominar un tema</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section how-section" id="como-funciona" aria-labelledby="como-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Cómo funciona</p>
+          <h2 id="como-title">De una duda a un tema dominado.</h2>
+          <p class="section-lead">Tres pasos, un solo lugar. Quizzit te acompaña desde la primera explicación hasta que compruebas que lo entiendes.</p>
+        </div>
+
+        <div class="how-layout">
+          <div class="step-tabs" role="tablist" aria-label="Pasos para estudiar en Quizzit">
+            <button class="step-tab is-active" type="button" role="tab" id="tab-entiende" aria-selected="true" aria-controls="panel-entiende" tabindex="0">
+              <span class="step-num">01</span>
+              <span class="step-copy"><strong>Entiende</strong><small>Explicaciones paso a paso, con el porqué de cada fórmula.</small></span>
+              <span class="tab-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="step-tab" type="button" role="tab" id="tab-practica" aria-selected="false" aria-controls="panel-practica" tabindex="-1">
+              <span class="step-num">02</span>
+              <span class="step-copy"><strong>Practica</strong><small>Si fallas, recibes una pista y puedes volver a intentarlo.</small></span>
+              <span class="tab-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="step-tab" type="button" role="tab" id="tab-comprueba" aria-selected="false" aria-controls="panel-comprueba" tabindex="-1">
+              <span class="step-num">03</span>
+              <span class="step-copy"><strong>Comprueba</strong><small>Evaluaciones por variante que te dicen si dominas el tema.</small></span>
+              <span class="tab-arrow" aria-hidden="true">↗</span>
+            </button>
+          </div>
+
+          <div class="step-panels">
+            <article class="step-panel is-active" id="panel-entiende" role="tabpanel" aria-labelledby="tab-entiende" tabindex="0">
+              <div class="panel-window">
+                <div class="panel-top">
+                  <span class="chip">Cálculo Diferencial</span>
+                  <span class="mono-label">Apartado 1 de 4</span>
+                </div>
+                <p class="panel-kicker">Límites y continuidad</p>
+                <h3>Límites laterales: acercarse por izquierda y por derecha</h3>
+                <div class="callout">
+                  <span class="mono-label">Antes de la definición, piensa esto</span>
+                  <p>Camina hacia una pared dando pasos que siempre reducen la distancia a la mitad. ¿Llegas a tocarla alguna vez?</p>
+                </div>
+                <div class="math-block" aria-label="El límite por la izquierda y por la derecha de f de x son iguales a L">
+                  <span>lim<sub>x→a⁻</sub> f(x)</span>
+                  <span class="math-eq">=</span>
+                  <span>lim<sub>x→a⁺</sub> f(x)</span>
+                  <span class="math-eq">=</span>
+                  <span class="math-accent">L</span>
+                </div>
+                <p class="panel-caption">Una función tiene límite en un punto cuando ambos lados llegan al mismo valor.</p>
+              </div>
+            </article>
+
+            <article class="step-panel" id="panel-practica" role="tabpanel" aria-labelledby="tab-practica" tabindex="0" hidden>
+              <div class="panel-window">
+                <div class="panel-top">
+                  <span class="chip">Práctica</span>
+                  <span class="mono-label">Ejercicio 1 de 4</span>
+                </div>
+                <p class="panel-kicker">Cálculo Diferencial · Límites y continuidad</p>
+                <h3>Calcula lim<sub>x→1</sub> (x<sup>2</sup> − 1) / (x − 1)</h3>
+                <div class="attempt-card">
+                  <div class="attempt-row">
+                    <span class="attempt-label">Tu respuesta</span>
+                    <span class="attempt-value">0</span>
+                    <span class="attempt-check" aria-hidden="true">×</span>
+                  </div>
+                  <p class="attempt-feedback bad"><strong>Todavía no.</strong> Revisa el procedimiento y vuelve a intentarlo.</p>
+                </div>
+                <div class="hint-box">
+                  <span class="mono-label">Pista</span>
+                  <p>Factoriza el numerador como diferencia de cuadrados.</p>
+                </div>
+                <p class="panel-caption">Cada intento te dice qué revisar antes de volver a probar.</p>
+              </div>
+            </article>
+
+            <article class="step-panel" id="panel-comprueba" role="tabpanel" aria-labelledby="tab-comprueba" tabindex="0" hidden>
+              <div class="panel-window">
+                <div class="panel-top">
+                  <span class="chip">Evaluación</span>
+                  <span class="mono-label">Límites y continuidad</span>
+                </div>
+                <p class="panel-kicker">Variantes de evaluación</p>
+                <h3>Elige una variante y comprueba lo que sabes.</h3>
+                <div class="variant-grid">
+                  <span class="variant is-active"><strong>Variante A</strong><small>5 preguntas · 1 abierta</small></span>
+                  <span class="variant"><strong>Variante B</strong><small>5 preguntas · 1 abierta</small></span>
+                  <span class="variant"><strong>Variante C</strong><small>5 preguntas · 1 abierta</small></span>
+                  <span class="variant"><strong>Variante D</strong><small>5 preguntas · 1 abierta</small></span>
+                </div>
+                <div class="mastery-card">
+                  <div class="mastery-copy">
+                    <span class="mastery-number">80%</span>
+                    <span class="mastery-text">de aciertos para dominar el tema. Al aprobar una variante, se cierra.</span>
+                  </div>
+                  <div class="meter" aria-hidden="true"><span></span></div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section features-section" id="dentro" aria-labelledby="dentro-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Dentro de Quizzit</p>
+          <h2 id="dentro-title">Todo lo que necesitas para no quedarte atascado.</h2>
+          <p class="section-lead">Un tema en Quizzit no es un PDF con ejercicios: es una ruta de estudio con explicación, práctica, evaluación y herramientas para resolver la duda concreta.</p>
+        </div>
+
+        <div class="bento">
+          <article class="feature feature-wide feature-steps">
+            <div class="feature-copy">
+              <p class="kicker kicker-small">Explicaciones</p>
+              <h3>Pasos cortos, fórmulas legibles y el porqué de cada cosa.</h3>
+              <p>Lee a tu ritmo y entiende qué hace cada transformación antes de pasar al siguiente apartado.</p>
+            </div>
+            <div class="feature-visual steps-visual" aria-hidden="true">
+              <div class="mini-step"><span>1</span><div><small>Regla de la potencia</small><strong>3x<sup>2</sup> → 6x</strong></div></div>
+              <div class="mini-step"><span>2</span><div><small>Término lineal</small><strong>2x → 2</strong></div></div>
+              <div class="mini-step"><span>3</span><div><small>Constante</small><strong>−5 → 0</strong></div></div>
+            </div>
+          </article>
+
+          <article class="feature feature-practice">
+            <p class="kicker kicker-small">Práctica</p>
+            <h3>Corrige y te da una pista si fallas.</h3>
+            <p>No necesitas esperar a la revisión del profesor para saber si vas bien.</p>
+            <div class="feature-visual answer-visual" aria-hidden="true">
+              <span class="answer-chip ok">✓ Correcto</span>
+              <span class="answer-chip">Pista disponible</span>
+              <span class="answer-chip">Reintentar</span>
+            </div>
+          </article>
+
+          <article class="feature feature-eval">
+            <p class="kicker kicker-small">Evaluaciones</p>
+            <h3>Cuatro variantes con una regla: 80% para dominar.</h3>
+            <p>Mide tu avance con preguntas abiertas y de opción múltiple.</p>
+            <div class="feature-visual variants-visual" aria-hidden="true">
+              <span>A</span><span>B</span><span>C</span><span>D</span>
+            </div>
+          </article>
+
+          <article class="feature feature-wide feature-tutor">
+            <div class="feature-copy">
+              <p class="kicker kicker-small">Tutor IA <span class="optional-tag">opcional</span></p>
+              <h3>Una duda concreta, una explicación a tu medida.</h3>
+              <p>Pide que te explique con un ejemplo, paso a paso o que te proponga ejercicios para practicar. Tú eliges el modo.</p>
+            </div>
+            <div class="feature-visual chat-visual" aria-hidden="true">
+              <div class="bubble bubble-user">¿Por qué se multiplica por el exponente?</div>
+              <div class="bubble bubble-tutor">
+                <span class="tutor-tag">Tutor IA</span>
+                Porque una potencia es una multiplicación repetida: <span class="math">x<sup>3</sup> = x · x · x</span>. Al derivar, uno de esos factores se queda fuera.
+              </div>
+            </div>
+          </article>
+
+          <article class="feature feature-labs">
+            <p class="kicker kicker-small">Laboratorios</p>
+            <h3>Matemáticas y código en el navegador.</h3>
+            <p>Grafica funciones, prueba expresiones y ejecuta Python o JavaScript sin salir de la página.</p>
+            <div class="feature-visual lab-visual" aria-hidden="true">
+              <svg viewBox="0 0 220 84" role="presentation">
+                <path d="M0 66 H220" stroke="rgba(207,192,238,.24)" stroke-width="1"/>
+                <path d="M0 22 H220" stroke="rgba(207,192,238,.12)" stroke-width="1"/>
+                <path d="M24 10 V78" stroke="rgba(207,192,238,.24)" stroke-width="1"/>
+                <path d="M110 8 V78" stroke="rgba(207,192,238,.14)" stroke-width="1"/>
+                <path d="M196 8 V78" stroke="rgba(207,192,238,.12)" stroke-width="1"/>
+                <path d="M24 68 C66 66 86 38 110 36 C138 34 172 16 208 10" fill="none" stroke="#ED159B" stroke-width="2.4" stroke-linecap="round"/>
+                <circle cx="134" cy="29" r="4" fill="#5EEAD4"/>
+                <line x1="20" y1="78" x2="216" y2="6" stroke="#CFC0EE" stroke-width="1.2" stroke-dasharray="4 5" opacity=".65"/>
+              </svg>
+              <pre class="code-mini"><code><span>total</span> = 0
+<span>for</span> n <span>in</span> [2, 3]:
+    total += n
+<span>print</span>(total)</code></pre>
+            </div>
+          </article>
+
+          <article class="feature feature-library">
+            <p class="kicker kicker-small">Biblioteca y narración</p>
+            <h3>Libros gratuitos y lecciones que puedes escuchar.</h3>
+            <p>Consulta referencias por tema y elige la voz que lee las explicaciones y el código animado.</p>
+            <div class="feature-visual voice-visual" aria-hidden="true">
+              <span class="voice-pill">OpenStax</span>
+              <span class="voice-pill">Strang</span>
+              <span class="voice-pill">Thompson</span>
+              <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section subjects-section" id="materias" aria-labelledby="materias-title">
+      <div class="wrap">
+        <div class="subjects-head">
+          <div>
+            <p class="kicker">Materias</p>
+            <h2 id="materias-title">Empieza por la materia que te está costando.</h2>
+          </div>
+          <p class="section-lead">Temas publicados y en crecimiento durante la beta. Cada uno con explicación, práctica y evaluación.</p>
+        </div>
+
+        <ul class="subject-grid">
+          <li class="subject-card">
+            <span class="subject-glyph" aria-hidden="true">∫</span>
+            <h3>Cálculo Diferencial</h3>
+            <p>Límites y continuidad · Reglas de derivación</p>
+            <a href="https://quizzit.app/temas/calculo-diferencial" class="text-link">Ver temas <span aria-hidden="true">↗</span></a>
+          </li>
+          <li class="subject-card">
+            <span class="subject-glyph" aria-hidden="true">Σ</span>
+            <h3>Álgebra Lineal</h3>
+            <p>Ecuaciones y factorización · Sistemas de ecuaciones</p>
+            <a href="https://quizzit.app/temas/algebra-lineal" class="text-link">Ver temas <span aria-hidden="true">↗</span></a>
+          </li>
+          <li class="subject-card">
+            <span class="subject-glyph" aria-hidden="true">P(A)</span>
+            <h3>Estadística</h3>
+            <p>Probabilidad básica · Regla de Laplace</p>
+            <a href="https://quizzit.app/temas/estadistica" class="text-link">Ver temas <span aria-hidden="true">↗</span></a>
+          </li>
+          <li class="subject-card">
+            <span class="subject-glyph subject-glyph-code" aria-hidden="true">&lt;/&gt;</span>
+            <h3>Programación I</h3>
+            <p>Control de flujo · Funciones · Estructuras de datos</p>
+            <a href="https://quizzit.app/temas/programacion-i" class="text-link">Ver temas <span aria-hidden="true">↗</span></a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section compare-section" aria-labelledby="compare-title">
+      <div class="wrap">
+        <div class="section-head section-head-narrow">
+          <p class="kicker">La diferencia</p>
+          <h2 id="compare-title">La diferencia está en lo que pasa cuando te atascas.</h2>
+        </div>
+
+        <div class="compare-grid">
+          <article class="compare-card compare-blind">
+            <p class="compare-label">Estudiar a ciegas</p>
+            <ul>
+              <li><span class="compare-mark" aria-hidden="true">×</span> Lees el apunte una vez y sigues.</li>
+              <li><span class="compare-mark" aria-hidden="true">×</span> Si fallas, no sabes en qué paso está el error.</li>
+              <li><span class="compare-mark" aria-hidden="true">×</span> Llegas al examen sin saber si dominas el tema.</li>
+            </ul>
+          </article>
+          <article class="compare-card compare-quizzit">
+            <p class="compare-label">Estudiar en Quizzit</p>
+            <ul>
+              <li><span class="compare-mark" aria-hidden="true">✓</span> Cada explicación va paso a paso, con el porqué.</li>
+              <li><span class="compare-mark" aria-hidden="true">✓</span> Si fallas, recibes una pista para corregir el error.</li>
+              <li><span class="compare-mark" aria-hidden="true">✓</span> La evaluación te dice si dominas el tema: 80% y variante cerrada.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section beta-section" id="beta" aria-labelledby="beta-title">
+      <div class="wrap">
+        <div class="beta-card">
+          <div class="beta-copy">
+            <p class="kicker">Beta pública</p>
+            <h2 id="beta-title">Prueba Quizzit antes del lanzamiento.</h2>
+            <p>Durante la beta puedes entrar con tu cuenta de Google y usar Quizzit completo sin tarjeta. En el lanzamiento se reinicia la base de datos: tu progreso de prueba no se conservará.</p>
+            <div class="beta-actions">
+              <a class="btn btn-primary" href="https://quizzit.app/login">Entrar a la beta <span aria-hidden="true">↗</span></a>
+              <a class="btn btn-quiet" href="https://quizzit.app">Abrir quizzit.app <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <div class="beta-facts" aria-label="Detalles de la beta">
+            <div class="beta-fact"><span class="beta-fact-k">Acceso</span><span>Con tu cuenta de Google, sin tarjeta.</span></div>
+            <div class="beta-fact"><span class="beta-fact-k">Precio</span><span>Gratis durante la beta pública.</span></div>
+            <div class="beta-fact beta-fact-warning"><span class="beta-fact-k">Aviso</span><span>La base de datos se reinicia en el lanzamiento.</span></div>
+            <div class="beta-status"><span class="live-dot" aria-hidden="true"></span> Beta pública abierta</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq-section" id="preguntas" aria-labelledby="faq-title">
+      <div class="wrap faq-layout">
+        <div class="faq-intro">
+          <p class="kicker">Preguntas</p>
+          <h2 id="faq-title">Lo que conviene saber antes de entrar.</h2>
+          <p class="section-lead">Si tienes otra duda, escríbenos desde <a href="https://quizzit.app/ayuda" class="inline-link">la página de ayuda</a>.</p>
+        </div>
+
+        <div class="faq-list">
+          <details>
+            <summary>¿Qué es Quizzit?</summary>
+            <p>Una plataforma de estudio para matemáticas y programación universitarias: explicaciones paso a paso, práctica con pistas, evaluaciones por tema, tutor IA, laboratorios y libros gratuitos.</p>
+          </details>
+          <details>
+            <summary>¿Cuánto cuesta?</summary>
+            <p>Durante la beta pública es gratis y no se pide tarjeta. Los planes de pago todavía no están disponibles.</p>
+          </details>
+          <details>
+            <summary>¿Qué pasa con mi progreso cuando salga la versión final?</summary>
+            <p>La base de datos se reinicia en el lanzamiento. Lo que avances durante la beta es de prueba y no se conservará cuando salgamos de beta.</p>
+          </details>
+          <details>
+            <summary>¿Cómo entro?</summary>
+            <p>Pulsa «Entrar a la beta» e inicia sesión con tu cuenta de Google. Tu cuenta se crea automáticamente al entrar.</p>
+          </details>
+          <details>
+            <summary>¿Qué materias hay?</summary>
+            <p>Hoy hay temas publicados de Cálculo Diferencial, Álgebra Lineal, Estadística y Programación I. El catálogo está creciendo durante la beta.</p>
+          </details>
+          <details>
+            <summary>¿El Tutor IA es obligatorio?</summary>
+            <p>No. El tutor es una herramienta opcional dentro de Quizzit: puedes estudiar con explicaciones y ejercicios sin usarlo.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="Quizzit — inicio">
+          <img src="assets/quizzit-logo.svg" alt="" width="32" height="32">
+          <span class="brand-name">Quizzit</span>
+        </a>
+        <p>Matemáticas y programación paso a paso.</p>
+        <p class="footer-beta"><span class="live-dot" aria-hidden="true"></span> Beta pública · La base de datos se reinicia en el lanzamiento</p>
+      </div>
+      <nav class="footer-links" aria-label="Pie de página">
+        <a href="https://quizzit.app/login">Entrar a Quizzit <span aria-hidden="true">↗</span></a>
+        <a href="https://quizzit.app/ayuda">Ayuda</a>
+        <a href="https://quizzit.app/terminos">Términos</a>
+        <a href="https://quizzit.app/privacidad">Privacidad</a>
+        <a href="https://github.com/XelioTK/Quizzit">Repositorio <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© 2026 Quizzit</span>
+      <span>Hecho para estudiar, no para acumular apuntes.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

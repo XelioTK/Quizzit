@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Quizzit">
+  <title>Quizzit</title>
+  <!-- Favicon variant, optimized for 16px tabs: no dark tile (it blends into
+       dark browser chrome), mark fills the canvas, dark disc inside the Q
+       keeps the white check readable on light or dark tab bars. -->
+  <defs>
+    <linearGradient id="qg" gradientUnits="userSpaceOnUse" x1="215" y1="160" x2="290" y2="345">
+      <stop offset="0" stop-color="#FF2E6E"/>
+      <stop offset="1" stop-color="#E80EA8"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EADFFB"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(-242 -207) scale(2.05)">
+    <circle cx="248" cy="246" r="54" fill="#0A0518"/>
+    <circle cx="248" cy="246" r="72" fill="none" stroke="url(#qg)" stroke-width="36"/>
+    <line x1="304" y1="296" x2="332" y2="322" stroke="url(#qg)" stroke-width="46" stroke-linecap="round"/>
+    <polyline points="231,241 243,254 270,228" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M192 160 V182 C215 198 271 198 294 182 V160 Z" fill="#CFC0EE" stroke="#0A0518" stroke-width="10" stroke-linejoin="round" paint-order="stroke"/>
+    <polygon points="132,150 243,108 344,142 243,184" fill="url(#cap)" stroke="#0A0518" stroke-width="11" stroke-linejoin="round" paint-order="stroke"/>
+    <line x1="338" y1="146" x2="342" y2="186" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="343" cy="193" r="9" fill="#FFFFFF"/>
+  </g>
+</svg>
