@@ -22,10 +22,10 @@ python3 -m http.server 4173
 
 ## Web de Quizzit
 
-- App y acceso a la beta: [quizzit.app](https://quizzit.app)
-- Ayuda: [quizzit.app/ayuda](https://quizzit.app/ayuda)
-- Términos: [quizzit.app/terminos](https://quizzit.app/terminos)
-- Privacidad: [quizzit.app/privacidad](https://quizzit.app/privacidad)
+- App y acceso a la beta: [quizzit.amplify.app](https://quizzit.amplify.app)
+- Ayuda: [quizzit.amplify.app/ayuda](https://quizzit.amplify.app/ayuda)
+- Términos: [quizzit.amplify.app/terminos](https://quizzit.amplify.app/terminos)
+- Privacidad: [quizzit.amplify.app/privacidad](https://quizzit.amplify.app/privacidad)
 
 ## Alcance
 
