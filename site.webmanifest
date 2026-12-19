@@ -1,0 +1,25 @@
+{
+  "name": "Quizzit · Matemáticas y programación paso a paso",
+  "short_name": "Quizzit",
+  "description": "Explicaciones paso a paso, práctica con pistas, evaluaciones por tema y tutor IA para matemáticas y programación universitarias.",
+  "lang": "es",
+  "start_url": "/Quizzit/",
+  "scope": "/Quizzit/",
+  "display": "browser",
+  "background_color": "#0A0518",
+  "theme_color": "#0A0518",
+  "icons": [
+    {
+      "src": "assets/quizzit-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
