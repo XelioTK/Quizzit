@@ -12,7 +12,7 @@ Landing pública de **Quizzit**: matemáticas y programación universitarias exp
 
 - Escritorio: [`assets/preview.png`](assets/preview.png) (1440×900)
 - Móvil: [`assets/preview-mobile.png`](assets/preview-mobile.png) (390×844)
-- Vista previa de enlaces: [`assets/og-image.png`](assets/og-image.png) (1200×630)
+- Vista previa de enlaces: [`assets/og-card.png`](assets/og-card.png) (1200×630)
 
 ## Qué hay aquí
 
@@ -27,7 +27,7 @@ Landing pública de **Quizzit**: matemáticas y programación universitarias exp
 
 La landing incluye título y descripción optimizados, URL canónica, directivas de rastreo, Open Graph y Twitter Cards con imagen 1200×630, datos estructurados (`WebSite`, `Organization`, `SoftwareApplication` y `FAQPage`) y sitemap con imágenes.
 
-- Imagen para la landing: [`assets/og-image.png`](assets/og-image.png)
+- Imagen para la landing: [`assets/og-card.png`](assets/og-card.png)
 - Imagen para la app (`quizzit.amplify.app`): [`assets/og-app.png`](assets/og-app.png)
 
 ## Ver en local
